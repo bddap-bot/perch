@@ -216,7 +216,7 @@ fn contain((w, h): (u32, u32)) -> ScalingMode {
     }
 }
 
-/// The mask takes the screen's aspect when play starts and when a phone turns,
+/// The mask takes the screen's aspect on page load and when a phone turns,
 /// which moves the camera and voids the empty scene anyway. Other resizes keep
 /// it, letterboxed, rather than recapture.
 #[allow(clippy::too_many_arguments)]
